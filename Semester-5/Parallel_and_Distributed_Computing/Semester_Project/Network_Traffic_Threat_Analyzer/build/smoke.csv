@@ -1,0 +1,2 @@
+sequence_number,source_ip,destination_ip,source_port,destination_port,protocol,length_bytes,mpi_rank,sub_worker_id,engine,classification,threat_category,reason_details
+1,192.168.1.10,10.0.0.20,54321,443,TCP,60,0,1,CPU-ForkJoinPool,NORMAL,NORMAL,"Normal"
