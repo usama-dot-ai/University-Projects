@@ -32,8 +32,8 @@ The application consists of three major development modules:
                       |
                       v
           +-------------------------+
-          | Traffic Collection &   |
-          | Packet Parsing         |
+          | Traffic Collection &    |
+          | Packet Parsing          |
           |       Member 1          |
           +-------------------------+
                       |
@@ -56,7 +56,7 @@ The application consists of three major development modules:
           +-------------------------+
           | Threat Detection &      |
           | Classification          |
-          |       Member 3           |
+          |       Member 3          |
           +-------------------------+
                       |
                       v
